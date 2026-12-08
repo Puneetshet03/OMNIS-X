@@ -42,7 +42,7 @@ scripts\start.bat
 ## Access URLs
 
 - **Frontend Command Center:** `http://localhost:5173/` (LAN devices can also use Vite's `Network` URL via Vite's `/api` proxy)
-- **Phone Access:** `phone:http://10.197.209.116:5173/`
+- **Phone Access:** `http://10.197.209.116:5173/`
 - **Backend Command Interface:** `http://127.0.0.1:8000/`
 - **FastAPI Swagger Docs:** `http://127.0.0.1:8000/docs`
 
