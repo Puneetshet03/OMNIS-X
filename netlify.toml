@@ -1,0 +1,12 @@
+# The React (Vite) app lives in the frontend/ folder, so Netlify builds from there.
+[build]
+  base = "frontend"
+  command = "npm ci --include=dev && npm run build"
+  publish = "dist"
+
+# Single-page app: send every route (e.g. /dashboard) to index.html so
+# React Router can handle it instead of Netlify returning "Page not found".
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
